@@ -1,16 +1,39 @@
-## Hi there 👋
+# Olá, eu sou Gustavo Henrique 👋
 
-<!--
-**gustavoh-dev/gustavoh-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
 
-Here are some ideas to get you started:
+🎓 Estudante de Análise e Desenvolvimento de Sistemas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+💼 Analista de Sistemas ERP
+
+🚀 Interesse em:
+- Automação de Processos
+- ERP
+- Python
+- SQL
+- Power BI
+- Integrações de Sistemas
+
+## Tecnologias
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## Projetos em Destaque
+
+🔹 Sistema Lavanderia Vasconcelos
+
+🔹 LexIA RiseUP
+
+🔹 Portfólio Profissional
+
+🔹 Projeto Hackathon FICR
+
+## Contato
+
+📧 Gustavoh2029@gmail.com
+
+💼 LinkedIn: www.linkedin.com/in/gustavo-henrique-vasconcelos
+
